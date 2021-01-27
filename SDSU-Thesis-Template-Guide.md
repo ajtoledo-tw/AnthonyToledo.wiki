@@ -6,7 +6,7 @@ Formatting your thesis can be broken down into three main tasks:
 2. Applying the appropriate preset styles to textual and non-textual elements
 3. Generating the Table of Contents, List of Tables/Figures
 
-## Sub-Document Import
+     ## Sub-Document Import
 <details>
   <summary>Click to expand!</summary>
   
@@ -17,7 +17,7 @@ Formatting your thesis can be broken down into three main tasks:
      * Sub bullets
 </details>
 
-## Applying Styles
+     ## Applying Styles
 <details>
   <summary>Click to expand!</summary>
   
