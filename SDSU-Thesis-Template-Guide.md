@@ -41,6 +41,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 ## Common Issues and Fixes
 <details>
+### 2-inch Dropped Margins
   <summary>Click to expand!</summary>
   
   ## Heading
