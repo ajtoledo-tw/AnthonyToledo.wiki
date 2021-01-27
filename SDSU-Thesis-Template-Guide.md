@@ -16,3 +16,25 @@ Formatting your thesis can be broken down into three main tasks:
      * With some
      * Sub bullets
 </details>
+
+## Applying Styles
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
+
+## Generating the TOC and Lists
+<details>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
