@@ -1,7 +1,8 @@
 This guide was created to teach you to format your thesis in accordance with SDSU Formatting Guidelines so that you may pass Montezuma Publishing's review process.
 
 # Formatting your Thesis
-Formatting your thesis can be broken down into three main tasks:
+Formatting your thesis can be broken down into three main tasks:  
+
 1. Completing a Sub-Document Import
 2. Applying the appropriate preset styles to textual and non-textual elements
 3. Generating the Table of Contents (TOC), List of Tables/Figures
@@ -13,7 +14,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 1. Download and open the template found here: https://www.montezumapublishing.com/thesisanddissertation/thesislinks
 
-2. Delete all text beginning with the paragraph directly following "INTRODUCTION" on page 1.  
+2. Delete all text beginning with the paragraph following "INTRODUCTION" on page 1.  
 
     a. Highlight the paragraph after INTRODUCTION on page 1.  
     b. Press `ctrl` + `shift` + `end`.  
