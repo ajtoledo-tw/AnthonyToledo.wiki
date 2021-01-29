@@ -14,7 +14,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 1. Download and open the template found here: https://www.montezumapublishing.com/thesisanddissertation/thesislinks
 
-2. Delete all text beginning with the paragraph following "INTRODUCTION" on page 1.  
+2. Delete all text after "INTRODUCTION" on page 1.  
 
     a. Highlight the paragraph after INTRODUCTION on page 1.  
     b. Press `ctrl` + `shift` + `end`.  
