@@ -34,7 +34,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 9. In the Master Document section, click **Unlink** and then **Close Outline View**.
 
-   You can now begin to format your thesis by applying the appropriate styles.
+   You can now begin to format your thesis by applying preset styles.
 </details>
 
 ## Applying Styles
