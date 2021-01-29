@@ -73,8 +73,8 @@ Formatting your thesis can be broken down into three main tasks:
      * Sub bullets
 </details>
 
-## Common Issues and Fixes
-### 2-inch Dropped Margins
+# Common Issues and Fixes
+## 2-inch Dropped Margins
 <details>
   <summary>Click to expand/collapse</summary>
   
@@ -85,7 +85,7 @@ Formatting your thesis can be broken down into three main tasks:
      * Sub bullets
 </details>
 
-### Managing In-text Citations & References
+## Managing In-text Citations & References
 <details>
   <summary>Click to expand/collapse</summary>
   
