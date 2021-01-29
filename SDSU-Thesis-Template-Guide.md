@@ -20,7 +20,7 @@ Formatting your thesis can be broken down into three main tasks:
     b. Press `ctrl` + `shift` + `end`.  
     c. Press `backspace` or `delete`.  
 
-3. Press `enter` as if you were writing a new paragraph under INTRODUCTION.
+3. Press `enter` to create a new paragraph under INTRODUCTION.
 
 4. Under the **View** tab, select **Outline**.
 
