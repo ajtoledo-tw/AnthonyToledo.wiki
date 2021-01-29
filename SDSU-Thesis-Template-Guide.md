@@ -15,9 +15,9 @@ Formatting your thesis can be broken down into three main tasks:
 
 2. Delete all text beginning with the paragraph directly following "INTRODUCTION" on page 1.  
 
-       a. Highlight the paragraph after INTRODUCTION on page 1.  
-       b. Press `ctrl `+ `shift `+ `end`.  
-       c. Press `backspace `or `delete`.  
+    a. Highlight the paragraph after INTRODUCTION on page 1.  
+    b. Press `ctrl` + `shift` + `end`.  
+    c. Press `backspace` or `delete`.  
 
 3. Press `enter` as if you were writing a new paragraph under INTRODUCTION.
 
