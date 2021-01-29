@@ -4,7 +4,7 @@ This guide was created to teach you to format your thesis in accordance with SDS
 Formatting your thesis can be broken down into three main tasks:  
 
 1. Completing a Sub-Document Import
-2. Applying the appropriate preset styles to textual and non-textual elements
+2. Applying preset styles to textual and non-textual elements
 3. Generating the Table of Contents (TOC), List of Tables/Figures
 
 ## 1. Sub-Document Import
