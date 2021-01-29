@@ -1,4 +1,4 @@
-This guide was designed to teach you to format your thesis in accordance with SDSU Formatting Guidelines so that you may pass Montezuma Publishing's review process.
+This guide was created to teach you to format your thesis in accordance with SDSU Formatting Guidelines so that you may pass Montezuma Publishing's review process.
 
 # Formatting your Thesis
 Formatting your thesis can be broken down into three main tasks:
@@ -40,11 +40,25 @@ Formatting your thesis can be broken down into three main tasks:
 <details>
   <summary>Click to expand/collapse</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+
+### Access the Style Gallery
+
+1. Locate the Styles section on the task bar.
+
+2. Click the pop-out button in the bottom-right corner of the Styles section.  
+
+   The Style Gallery will appear on the righthand side of the MS Word document.
+
+
+### Apply Styles to Text
+
+1. Click on the piece of text that you would like to apply a style to.  
+
+2. Navigate to the Style Gallery.  
+
+3. Click on the style that you would like to apply.  
+
+   MS Word will format the piece of text according to the selected style.
 </details>
 
 ## 3. Generating the TOC and Lists
