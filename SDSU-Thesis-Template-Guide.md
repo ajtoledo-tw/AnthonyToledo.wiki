@@ -51,7 +51,7 @@ Formatting your thesis can be broken down into three main tasks:
    The Style Gallery will appear on the righthand side of the MS Word document.
 
 
-### 2. Apply Styles to Text
+### Apply Styles to Text
 
 1. Click on the piece of text that you would like to apply a style to.  
 
