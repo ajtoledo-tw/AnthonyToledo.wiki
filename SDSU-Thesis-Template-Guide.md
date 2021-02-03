@@ -24,11 +24,11 @@ Formatting your thesis can be broken down into three main tasks:
 
 4. Under the **View** tab, select **Outline**.  
 
-![Select Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/outline_view.png)
+
 
 5. Click **Show Document** in the Master Document section.  
 
-![Show Document](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/show_document.png)
+
 
 6. Click the **Insert** button to the right of the **Show Documents** button.
 
@@ -38,7 +38,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 9. In the Master Document section, click **Unlink** and then **Close Outline View**.  
 
-![Unlink then Close Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/click_unlink.png)
+
 
    You can now begin to format your thesis by applying preset styles.
 </details>
