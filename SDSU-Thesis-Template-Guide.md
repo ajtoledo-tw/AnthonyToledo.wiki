@@ -24,7 +24,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 4. Under the **View** tab, select **Outline**.  
 
-![Select Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/outline_view.png)
+
 
 5. Click **Show Document** in the Master Document section.  
 
