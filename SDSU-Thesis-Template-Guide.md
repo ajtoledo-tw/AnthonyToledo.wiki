@@ -50,20 +50,18 @@ Formatting your thesis can be broken down into three main tasks:
 
 ### Access the Style Gallery
 
-1. Locate the Styles section on the task bar.
-
-2. Click the pop-out button in the bottom-right corner of the Styles section.  
+1. Click the pop-out button in the bottom-right corner of the Styles section.  
 
    The Style Gallery will appear on the righthand side of the MS Word document.
 
 
 ### Apply Styles to Text
 
-1. Click on the piece of text that you would like to apply a style to.  
+2. Click on the piece of text that you would like to apply a style to.  
 
-2. Navigate to the Style Gallery.  
+3. Navigate to the Style Gallery.  
 
-3. Click on the style that you would like to apply.  
+4. Click on the style that you would like to apply.  
 
    MS Word will format the piece of text according to the selected style.
 </details>
