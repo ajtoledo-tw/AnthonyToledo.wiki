@@ -59,11 +59,9 @@ Formatting your thesis can be broken down into three main tasks:
 
 ### Apply Styles to Text
 
-2. Click on the piece of text that you would like to apply a style to.  
+2. Click on the piece of text that you would like to format.  
 
-3. Navigate to the Style Gallery.  
-
-4. Click on the style that you would like to apply.  
+3. In the Style Gallery, click the appropriate style.  
 
    MS Word will format the piece of text according to the selected style.
 </details>
