@@ -52,6 +52,8 @@ Formatting your thesis can be broken down into three main tasks:
 
 1. Click the pop-out button in the bottom-right corner of the Styles section.  
 
+![Access the MS Word Style Gallery](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/pop_out_style_gallery_RESIZED.png)
+
    The Style Gallery will appear on the righthand side of the MS Word document.
 
 
