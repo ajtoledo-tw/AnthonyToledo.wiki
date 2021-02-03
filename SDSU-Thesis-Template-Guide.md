@@ -26,7 +26,9 @@ Formatting your thesis can be broken down into three main tasks:
 
 ![Select Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/outline_view.png)
 
-5. Click **Show Document** in the Master Document section.
+5. Click **Show Document** in the Master Document section.  
+
+![Show Document](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/show_document.png)
 
 6. Click the **Insert** button to the right of the **Show Documents** button.
 
