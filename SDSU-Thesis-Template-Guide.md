@@ -7,7 +7,7 @@ Formatting your thesis can be broken down into three main tasks:
 2. Applying preset styles to textual and non-textual elements
 3. Generating the Table of Contents (TOC), List of Tables/Figures
 
-## 1. Sub-Document Import
+## Sub-Document Import
 <details>
   <summary>Click to expand/collapse</summary>
 
@@ -43,7 +43,7 @@ Formatting your thesis can be broken down into three main tasks:
    You can now begin to format your thesis by applying preset styles.
 </details>
 
-## 2. Applying Styles
+## Applying Styles
 <details>
   <summary>Click to expand/collapse</summary>
   
@@ -66,7 +66,7 @@ Formatting your thesis can be broken down into three main tasks:
    MS Word will format the piece of text according to the selected style.
 </details>
 
-## 3. Generating the TOC and Lists
+## Generating the TOC and Lists
 <details>
   <summary>Click to expand/collapse</summary>
   
