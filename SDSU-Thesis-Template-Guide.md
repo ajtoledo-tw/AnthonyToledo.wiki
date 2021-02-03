@@ -36,7 +36,9 @@ Formatting your thesis can be broken down into three main tasks:
 
 8. Click **No to All** on the next prompt.
 
-9. In the Master Document section, click **Unlink** and then **Close Outline View**.
+9. In the Master Document section, click **Unlink** and then **Close Outline View**.  
+
+![Unlink then Close Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/click_unlink.png)
 
    You can now begin to format your thesis by applying preset styles.
 </details>
