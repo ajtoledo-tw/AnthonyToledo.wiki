@@ -63,6 +63,8 @@ Formatting your thesis can be broken down into three main tasks:
 
 3. In the Style Gallery, click the appropriate style.  
 
+
+
    MS Word will format the piece of text according to the selected style.
 </details>
 
