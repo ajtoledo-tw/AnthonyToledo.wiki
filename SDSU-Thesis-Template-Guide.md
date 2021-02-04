@@ -72,7 +72,15 @@ Formatting your thesis can be broken down into three main tasks:
 <details>
   <summary>Click to expand/collapse</summary>
   
-  ## Heading
+The following styles must be applied to the appropriate textual elements before generating the TOC:  
+
+* Chapter Label
+* Chapter Title
+* Heading (up to level 5)
+* Table Title
+* Figure Caption
+
+
   1. A numbered
   2. list
      * With some
