@@ -70,19 +70,23 @@ Formatting your thesis can be broken down into three main tasks:
 
 ## Generating the TOC and Lists
 <details>
-  <summary>Click to expand/collapse</summary>
+  <summary>Click to expand/collapse</summary>  
+
   
-The following styles must be applied to the appropriate textual elements before generating the TOC:  
+The following styles must be applied to the appropriate textual elements before generating the TOC and Lists of Tables/Figures:  
 
 * Chapter Label
 * Chapter Title
-* Heading (up to level 5)
+* Heading 1 through 5
 * Table Title
 * Figure Caption
 
+Once you have applied each of the above styles:  
 
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+1. Right-click on the Table of Contents.  
+
+2. Click **Update Field**.  
+
+    
+  
 </details>
