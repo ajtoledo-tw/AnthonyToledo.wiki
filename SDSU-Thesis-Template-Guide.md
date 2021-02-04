@@ -1,4 +1,4 @@
-This guide was created to teach you to format your thesis in accordance with SDSU Formatting Guidelines and pass Montezuma Publishing's review process.
+This guide was created to teach you to format your thesis in accordance with SDSU Formatting Guidelines in order to pass Montezuma Publishing's review process.
 
 # Formatting your Thesis
 Formatting your thesis can be broken down into three main tasks:  
