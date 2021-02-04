@@ -87,7 +87,7 @@ Once you have applied each of the above styles:
 
 2. Click **Update Field**.  
 
-    ![Generate the Table of Contents](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_style_demo.gif)
+    
   
 MS Word will generate each item in the TOC based on the applied styles.  
 
