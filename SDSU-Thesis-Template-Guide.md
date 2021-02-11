@@ -72,6 +72,7 @@ Formatting your thesis can be broken down into three main tasks:
 <details>
   <summary>Click to expand/collapse</summary>  
 
+
   
 The following styles must be applied to the appropriate textual elements before generating the TOC and Lists of Tables/Figures:  
 
