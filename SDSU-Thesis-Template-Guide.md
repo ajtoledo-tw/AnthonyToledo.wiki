@@ -9,9 +9,9 @@ Formatting your thesis can be broken down into three main tasks:
 
 ## Sub-Document Import
 <details>
-  <summary>Click to expand/collapse</summary>
-
-
+  <summary>Click to expand/collapse</summary>  
+  
+  
 1. Download and open the template found here: https://www.montezumapublishing.com/thesisanddissertation/thesislinks
 
 2. Delete all text after "INTRODUCTION" on page 1.  
