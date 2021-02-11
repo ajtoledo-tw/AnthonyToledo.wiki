@@ -22,7 +22,7 @@ Formatting your thesis can be broken down into three main tasks:
 
 3. Press `enter` to create a new paragraph under INTRODUCTION.
 
-4. Under the **View** tab, select **Outline**.  
+4. Under the **View** tab, click **Outline**.  
 
     ![Select Outline View](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/outline_view_RESIZED.png)
 
