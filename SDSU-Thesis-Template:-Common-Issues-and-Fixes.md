@@ -3,31 +3,22 @@
 <details>
   <summary>Click to expand/collapse</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  ## Coming soon! Check back later.  
+  
 </details>
 
 ## Creating Lists of Schemes and Plates
 <details>
   <summary>Click to expand/collapse</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  ## Coming soon! Check back later.  
+  
 </details>
 
 ## Managing In-text Citations & References
 <details>
   <summary>Click to expand/collapse</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  ## Coming soon! Check back later.  
+  
 </details>
