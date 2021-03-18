@@ -25,7 +25,7 @@
   
 4. Give the style a new and simple name (e.g., Plate Title).  
   
-   
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate_demo.gif)
   
 </details>
 
