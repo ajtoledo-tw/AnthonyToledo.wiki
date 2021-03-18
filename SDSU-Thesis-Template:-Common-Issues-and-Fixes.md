@@ -15,6 +15,8 @@
   
 1. Copy and paste the List of Figure or Tables onto a new page.  
   
+2. Edit the preliminary page title accordingly.
+  
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/list_of_plates_copy_demo.gif?raw=true)
   
 </details>
