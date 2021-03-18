@@ -21,7 +21,11 @@
   
 3. At the bottom of the **Style Gallery**, click the **New Style** button.
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate.png)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate.png)  
+  
+4. Give the style a new and simple name (e.g., Plate Title).  
+  
+   
   
 </details>
 
