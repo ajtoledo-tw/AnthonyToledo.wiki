@@ -19,15 +19,17 @@
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/list_of_plates_copy_demo.gif?raw=true)  
   
-3. At the bottom of the **Style Gallery**, click the **New Style** button.
+3. In the **Style Gallery**, select either the Table Title or Caption style.    
+  
+4. At the bottom of the **Style Gallery**, click the **New Style** button.  
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate.png)  
   
-4. Give the style an easy-to-remember name (e.g., Plate Title).  
+5. Give the style an easy-to-remember name (e.g., Plate Title).  
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate_demo.gif)  
   
-5. Apply the new style to the plate title or scheme caption.  
+6. Apply the new style to the plate title or scheme caption.  
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_plate_title_style.png)
 </details>
