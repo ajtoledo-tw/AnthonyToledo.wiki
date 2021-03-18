@@ -17,7 +17,10 @@
   
 2. Edit the preliminary page title accordingly.
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/list_of_plates_copy_demo.gif?raw=true)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/list_of_plates_copy_demo.gif?raw=true)  
+  
+3. At the bottom of the **Style Gallery**, create a new style with a new name (e.g., Plate Title).
+  
   
 </details>
 
