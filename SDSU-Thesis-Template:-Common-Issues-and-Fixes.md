@@ -31,7 +31,11 @@
   
 6. Apply the new style to the plate title or scheme caption.  
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_plate_title_style.png)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_plate_title_style.png)  
+  
+7. Right click the List of Plates or Schemes, and click **Toggle Field Codes**.  
+  
+   
 </details>
 
 ## Managing In-text Citations & References
