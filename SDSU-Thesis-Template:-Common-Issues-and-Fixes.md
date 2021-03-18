@@ -10,7 +10,7 @@
 ## Creating Lists of Schemes and Plates
 <details>
   <summary>Click to expand/collapse</summary>
-  
+    
   To create a List of Plates or Schemes:  
   
   1. Copy the List of Figures or Tables onto a new page.
