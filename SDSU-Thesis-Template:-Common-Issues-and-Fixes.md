@@ -25,8 +25,11 @@
   
 4. Give the style an easy-to-remember name (e.g., Plate Title).  
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate_demo.gif)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate_demo.gif)  
   
+5. Apply the new style to the plate title or scheme caption.  
+  
+   
 </details>
 
 ## Managing In-text Citations & References
