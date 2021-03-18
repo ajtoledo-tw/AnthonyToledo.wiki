@@ -29,7 +29,7 @@
   
 5. Apply the new style to the plate title or scheme caption.  
   
-   
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_plate_title_style.png)
 </details>
 
 ## Managing In-text Citations & References
