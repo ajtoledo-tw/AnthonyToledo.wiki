@@ -11,6 +11,7 @@
 <details>
   <summary>Click to expand/collapse</summary>  
   
+To create a List of Plates or Schemes:
   
 1. Copy and paste the List of Figure or Tables onto a new page.
   
