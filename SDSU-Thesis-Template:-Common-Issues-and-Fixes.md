@@ -29,7 +29,7 @@
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/new_style_plate_demo.gif)  
   
-6. Apply the new style to the plate title or scheme caption.  
+6. Apply the new style to all plate titles or scheme captions.  
   
    ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/apply_plate_title_style.png)  
   
@@ -41,7 +41,9 @@
   
 9. Right click the field code and click **Update Field**.  
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate_demo.gif)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate_demo.gif)  
+  
+   Your List of Plates or Schemes will list each plate title or scheme caption.
 </details>
 
 ## Managing In-text Citations & References
