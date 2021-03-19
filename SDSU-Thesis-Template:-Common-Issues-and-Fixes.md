@@ -35,7 +35,13 @@
   
 7. Right click the List of Plates or Schemes, and click **Toggle Field Codes**.  
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate.png)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate.png)  
+  
+8. Edit the field code to match the name of the new style you created.  
+  
+9. Right click the field code and click **Update Field**.  
+  
+   
 </details>
 
 ## Managing In-text Citations & References
