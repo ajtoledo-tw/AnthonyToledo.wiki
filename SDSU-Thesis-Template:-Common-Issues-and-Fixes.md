@@ -35,7 +35,7 @@
   
 7. Right click the List of Plates or Schemes, and click **Toggle Field Codes**.  
   
-   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate_RESIZED.png)
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate.png)
 </details>
 
 ## Managing In-text Citations & References
