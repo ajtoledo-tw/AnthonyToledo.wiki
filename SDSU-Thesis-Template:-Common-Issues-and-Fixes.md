@@ -41,7 +41,7 @@
   
 9. Right click the field code and click **Update Field**.  
   
-   
+   ![](https://github.com/ajtoledo-tw/AnthonyToledo/blob/main/toggle_field_code_plate_demo.gif)
 </details>
 
 ## Managing In-text Citations & References
